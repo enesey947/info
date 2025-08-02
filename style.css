@@ -1,0 +1,825 @@
+@import url('https://fonts.googleapis.com/css2?family=Marck+Script&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+    --anarenk: rgb(221, 221, 48);
+    --siyah: rgb(26, 26, 26);
+    --border: 1px solid rgb(26, 26, 26);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    transition: 0.3s all ease;
+}
+
+html {
+    overflow-x: hidden;
+}
+
+section {
+    padding: 10px 7%;
+}
+
+.btn {
+    background-color: black;
+    color: white;
+    padding: 10px 30px;
+    display: inline-block;
+    border-radius: 30px;
+}
+
+.btn:hover {
+    background-color: var(--anarenk);
+    color: var(--siyah);
+}
+
+body {
+    background-color: var(--anarenk);
+    font-family: 'Poppins', 'Helvetica', 'Marcky';
+    color: rgb(26, 26, 26);
+}
+
+/* NAVBAR YAPIMI */
+
+header .aramaAlani {
+    position: absolute;
+    top: 115%;
+    right: 7%;
+    background-color: white;
+    width: 500px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    border-radius: 30px;
+    transform: scaleY(0);
+}
+
+header .aramaAlani.active {
+    transform: scaleY(1);
+}
+
+header .aramaAlani i {
+    cursor: pointer;
+    font-size: 22px;
+    margin-right: 15px;
+    color: var(--siyah);
+}
+
+header .aramaAlani input {
+    width: 100%;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 7%;
+    margin: 1.25rem 7%;
+    border-radius: 30rem;
+    background-color: white;
+    box-shadow: 0px 3px 20px 0 rgba(26, 26, 26, 0.5);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .navbar {
+    display: flex;
+    column-gap: 20px;
+}
+
+header nav a {
+    font-size: 1.05rem;
+    font-family: "Marcky";
+}
+
+header nav a.active,
+header nav a:hover {
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+header .logo img {
+    height: 6rem;
+    width: 6rem;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+header .buttons {
+    display: flex;
+    column-gap: 12px;
+}
+
+header .buttons i {
+    font-size: 1.10rem;
+    cursor: pointer;
+}
+
+header .sepetKutusu{
+    position: absolute;
+    top: 95%;
+    height: calc(100vh - 90px);
+    width: 350px;
+    background-color: white;
+    right: -100%;
+}
+
+header .sepetKutusu.active {
+    right: 30px;
+}
+
+header .sepetKutusu .cart-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+}
+
+header .sepetKutusu .cart-item .bi-x {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    font-size: 23px;
+    cursor: pointer;
+    color: var(--siyah);
+}
+
+header .sepetKutusu .cart-item img {
+    height: 70px;
+}
+
+header .sepetKutusu .cart-item:hover {
+    box-shadow: 0 0 10px 0 rgb(0, 0, 0,0.75);
+}
+
+header .sepetKutusu .cart-item .content h3 {
+    font-size: 20px;
+    color: var(--siyah);
+    padding-bottom: 5px;
+}
+
+header .sepetKutusu .cart-item .content .fiyati {
+    font-size: 15px;
+    color: var(--siyah);
+
+}
+
+header .sepetKutusu .btn {
+    width: 100%;
+    text-align: center;
+     
+}
+
+header .buttons .burger {
+    display: none;
+}
+
+/* NAVBAR YAPIMI */
+
+/* Anasayfa Yapımı */
+
+.anasayfa {
+    background: url(images/home.jpg) no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    margin-top: -143px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.anasayfa .content {
+    max-width: 600px;
+}
+
+.anasayfa h3 {
+    font-size: 5rem;
+    color: white;
+    letter-spacing: 5px;
+    line-height: 90px;
+}
+
+.anasayfa p {
+    color: #ccc;
+    line-height: 25px;
+    margin-bottom: 2rem;
+}
+
+/* Anasayfa Yapımı */
+
+/* MENÜ style */
+
+
+
+.menü h1 {
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    font-family: 'Marcky';
+    font-weight: bolder;
+    font-size: 2rem;
+    border-bottom: var(--border);
+    text-transform: uppercase;
+}
+
+.menü span {
+    color: white;
+}
+
+.box-container {
+    padding: 20px 0;
+}
+
+.menü .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.menü .box-container .box {
+    background-color: white;
+    border-radius: 20px;
+    padding: 20px;
+
+}
+
+.menü .box-container .box .boxust {
+    padding: 15px 0;
+}
+
+.menü .box-container .box .kategori {
+    color: var(--siyah);
+    font-family: 'Montrserrat';
+    font-size: 1.07rem;
+    text-transform: capitalize;
+    letter-spacing: 3px;
+}
+
+.menü .box-container .box .title {
+    font-family: "Marcky";
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--siyah);
+    margin-top: 10px;
+}
+
+.menü .box-container .box .price {
+    color: rgb(201, 44, 44);
+    font-family: "Marcky";
+    font-weight: bold;
+    font-size: 1.40rem;
+    margin-top: 5px;
+}
+
+.menü .box-container .box .price span {
+    color: #929292;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    padding: 0 2px;
+    text-decoration: line-through;
+}
+
+.menü .box-container .box .image {
+    width: 100%;
+    object-fit: cover;
+}
+
+/* MENÜ style */
+
+
+/* ÜRÜNLER STYLE  */
+
+.urunler h1 {
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    font-family: 'Marcky';
+    font-weight: bolder;
+    font-size: 2rem;
+    border-bottom: var(--border);
+    text-transform: uppercase;
+}
+
+.urunler span {
+    color: white;
+}
+
+.box-container {
+    padding: 20px 0;
+}
+
+.urunler .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.urunler .box-container .box {
+    background-color: white;
+    border-radius: 20px;
+    height: 580px;
+    overflow: hidden;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.urunler .box-container .box .boxüst {
+    display: flex;
+    flex-direction: column;
+}
+
+.urunler .box-container .box .boxüst .ad {
+    color: var(--siyah);
+    font-size: 1.40rem;
+    padding: 3px 13px;
+    font-family: 'Montserrat';
+    font-weight: 600;
+    text-transform: uppercase;
+
+}
+
+.urunler .box-container .box .boxüst .isim {
+    color: var(--siyah);
+    font-size: 2rem;
+    padding: 0 13px;
+    font-family: "Helvetica";
+    font-weight: bold;
+}
+
+.urunler .box-container .box .boxalt {
+    display: flex;
+    justify-content: space-between;
+}
+
+.urunler .box-container .box .boxalt .bilgi {
+    display: flex;
+    flex-direction: column;
+}
+
+.urunler .box-container .box .boxalt .bilgi .fiyat {
+    color: rgb(201, 44, 44);
+    font-family: "Marcky";
+    font-weight: bold;
+    font-size: 1.40rem;
+    padding: 3px 13px;
+}
+
+.urunler .box-container .box .boxalt .bilgi .gramaj {
+    color: var(--siyah);
+    padding: 0 13px;
+    font-family: "helvetica";
+    font-size: 1rem;
+}
+
+.urunler .box-container .box .boxalt .button i {
+    font-size: 2.3rem;
+    cursor: pointer;
+
+}
+
+.urunler .box-container .box .image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+
+.urunler .box-container .box:last-child {
+    background: url(images/dark-product.jpg)no-repeat;
+    background-position: center;
+    background-size: cover;
+
+}
+
+.urunler .box-container .box .boxüst .dark-ad {
+    color: white !important;
+    z-index: 50;
+}
+
+.urunler .box-container .box .boxüst .dark-isim {
+    color: white;
+    z-index: 50;
+}
+
+.urunler .box-container .box .boxalt .bilgi .dark-fiyat {
+    color: white;
+    z-index: 50;
+}
+
+.urunler .box-container .box .boxalt .bilgi .dark-gramaj {
+    color: white;
+    z-index: 50;
+}
+
+.urunler .box-container .box .boxalt .butonUc {
+    color: white;
+    z-index: 50;
+}
+
+.urunler .box-container .box .boxalt .button i:hover {
+    color: var(--anarenk);
+}
+
+/* ÜRÜNLER STYLE  */
+
+/* HAKKIMIZDA  */
+
+.hakkımızda h1 {
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    font-family: 'Marcky';
+    font-weight: bolder;
+    font-size: 2rem;
+    border-bottom: var(--border);
+    text-transform: uppercase;
+}
+
+.hakkımızda span {
+    color: white;
+}
+
+.hakkimizda {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.hakkimizda .hakkimizda-image,
+.hakkimizda .hakkimizda-p {
+    flex: 1 1 45%;
+    max-width: 50%;
+}
+
+.hakkimizda .hakkimizda-image img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    gap: 20px;
+}
+
+.hakkimizda-p {
+    color: white;
+}
+
+.hakkimizda-p p {
+    padding: 12px ;
+    font-size: 1rem;
+    font-family: "Montserrat";
+}
+
+.hakkimizda-p h3 {
+    color: white;
+    font-family: "Helvetica";
+    font-size: 2.5rem;
+}
+
+.hakkimizda-p .btn:hover {
+    color: var(--siyah);
+    background-color: white;
+}
+
+/* HAKKIMIZDA  */
+
+
+/* YORUMLAR  */
+
+.yorumlar h1 {
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    font-family: 'Marcky';
+    font-weight: bolder;
+    font-size: 2rem;
+    border-bottom: var(--border);
+    text-transform: uppercase;
+}
+
+.yorumlar span {
+    color: white;
+}
+
+.yorumlar .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.yorumlar .box-container .box {
+    background-color: white;
+    padding: 40px 20px;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.yorumlar .box-container .box .yorumImg {
+    width: 55%;
+}
+
+.yorumlar .box-container .box p {
+    text-align: center;
+    padding: 6px;
+    font-family: 'Poppins';
+    font-size: 0.95rem;
+}
+
+.yorumlar .box-container .box .kisiImg {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: var(--border);
+    object-fit: cover;
+    margin-top: 15px;
+    margin-bottom: 8px;
+}
+
+.yorumlar .box-container .box .kisiAdi {
+    color: rgb(240, 45, 45);
+    cursor: pointer;
+    font-family: 'Helvetica';
+    font-size: 1.20rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.yorumlar .box-container .box .kisiAdi:hover {
+    text-decoration: underline;
+}
+
+.yorumlar .box-container .box .stars i {
+    color: orange;
+}
+
+/* YORUMLAR  */
+
+
+/* İLETİŞİM ALANI  */
+
+.iletisim h1 {
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    font-family: 'Marcky';
+    font-weight: bolder;
+    font-size: 2rem;
+    border-bottom: var(--border);
+    text-transform: uppercase;
+}
+
+.iletisim span {
+    color: white;
+}
+
+.iletisim .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: black;
+    height: 400px;
+    margin-top: 20px;
+}
+
+.iletisim .row .map {
+    min-height: 400px;
+    flex: 1 1 480px;
+}
+
+.iletisim .row form {
+    min-height: 450px;
+    flex: 1 1 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.iletisim .row form h3 {
+    color: white;
+    font-size: 2rem;
+    font-family: 'Helvetica';
+    letter-spacing: 5px;
+}
+
+.iletisim .row form .input-box {
+    padding: 12px 0;
+    display: flex;
+    align-items: center;
+}
+
+.iletisim .row form .input-box input {
+    width: 400px;
+    background-color: black;
+    color: white;
+    padding: 17px;
+    height: 1.10rem;
+    border-radius: 30px;
+    border: 1px solid rgb(26, 26, 26);
+}
+
+.iletisim .row form .input-box input:focus {
+    border: 2px solid #686868;
+}
+
+.iletisim .row form .input-box i {
+    color: white;
+    font-size: 1.50rem;
+    margin-right: 0.50rem;
+}
+
+.iletisim .row form .btn {
+    margin-top: 20px;
+}
+
+/* İLETİŞİM ALANI  */
+
+/* BLOG ALANI  */
+
+.blog h1 {
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    font-family: 'Marcky';
+    font-weight: bolder;
+    font-size: 2rem;
+    border-bottom: var(--border);
+    text-transform: uppercase;
+}
+
+.blog span {
+    color: white;
+}
+
+.blog .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.blog .box-container .box {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 20px;
+    overflow: hidden;
+    height: 430px;
+}
+
+.blog .box-container .box .image img {
+    width: 100%;
+    object-fit: cover;
+    height: auto;
+    transition: 0.7s all ease;
+}
+
+.blog .box-container .box .icerik {
+    padding: 5px 10px ;
+    margin-top: .5rem;
+}
+
+.blog .box-container .box .icerik .title {
+    font-size: 1.45rem;
+    font-family: "Montserrat";
+    margin-bottom: .3rem;
+}
+
+.blog .box-container .box .icerik .date {
+    color: black;
+    font-size: 1.20rem;
+    font-size: "Montserrat";
+}
+
+.blog .box-container .box .icerik .detay {
+    font-size: 1.03rem;
+    font-family: "Mocky";
+    margin-top: 0.95rem;
+    margin-bottom: 1.10rem;
+}
+
+.blog .box-container .box .image img:hover {
+    transform: scale(1.2);
+}
+
+
+/* BLOG ALANI  */
+
+/* FOOTER ALANI */
+
+.footer {
+    background-color: var(--siyah);
+    height: 170px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    bottom: 0;
+}
+
+.footer .arama {
+    position: relative;
+}
+
+.footer .arama input {
+    padding: 7px;
+    border-radius: 20px;
+    border: black;
+    margin-top: 20px;
+}
+
+.footer .arama input:focus {
+    background-color: #ccc;
+}
+
+.footer .arama i {
+    position: absolute;
+    top: 21px;
+    right: 10px;
+    color: black;
+    opacity: 0.8;
+    font-size: 0.95rem;
+}
+
+.footer .socialMedia {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1.40rem;
+    margin-bottom: 1.10rem;
+}
+
+.footer .socialMedia a{
+    color: white;
+    padding: 10px 15px;
+    margin-left: 2rem;
+    letter-spacing: 2px;
+    font-family: 1.30rem;
+}
+
+.footer .socialMedia a:hover {
+    border-top: 2px solid black;
+    border-left: 2px solid black;
+    background-color: var(--anarenk);
+    color: black;
+    border-radius: 20px;
+    transition: 0.5s ease-in-out;
+}
+
+.footer .hak {
+    font-size: 0.80rem;
+    font-family: "Montserrat";
+}
+
+/* FOOTER ALANI */
+
+/* RESPONSİVE  */
+
+@media(max-width:768px) {
+    header .navbar {
+        display: none;
+    }
+    header .buttons .burger {
+        display: block;
+    }
+
+    /* anasayfa  */
+
+    .anasayfa .content {
+        margin-top: 2rem;
+    }
+    /* anasayfa  */
+
+    /* ÜRÜNLER  */
+    .urunler .box-container {
+        display: flex;
+        flex-direction: column;
+        height: max-content;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .header .navbar.active {
+        right: 30px;
+    }
+    
+
+    /* ÜRÜNLER  */
+
+
+
+
+}
+
+
+/* RESPONSİVE  */
